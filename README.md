@@ -2,7 +2,7 @@
 
 author:   RVK-Koordinierungsstelle in der ULB Münster
 email:    rvk.ulb@uni‐muenster.de
-version:  2026-11-25
+version:  2026-12-02
 
 logo:     https://upload.wikimedia.org/wikipedia/commons/6/65/Regensburger_Verbundklassifikation_RVK_logo.svg
 icon:     https://upload.wikimedia.org/wikipedia/commons/6/65/Regensburger_Verbundklassifikation_RVK_logo.svg
@@ -11,7 +11,7 @@ language: de
 narrator: German Female
 
 mode:     Presentation
-LIA.settings.tocDepth = 1
+tocDepth: 1
 
 comment:  Einführung in die Regensburger Verbundklassifikation (RVK)
 tags:     Bibliothek, Bestandsmanagement, Bestandserschließung, Regensburger Verbundklassifikation, RVK, Tutorial
@@ -96,10 +96,8 @@ Nach Abschluss des Kurses …
 Stand
 -------------------------
 
-25\. November 2026 <br/>
-Word- & PDF-Export-Dateien Stand 18.11.2026 (z.B. zur Kommentierung): [Download via Swisstransfer](https://www.swisstransfer.com/dl/01a1f7c3-02a8-700b-8433-8472a7323a28 "zum Download der Word- & PDF-Export-Fassung des Kurses von Swisstransfer") (LInk gültig bis zum 19.12.2026)
-
-<br/>
+2\. Dezember 2026 
+<br/><br/>
 
 
 Erstellung 
@@ -143,6 +141,8 @@ Koordinierungsstelle RVK der ULB Münster, [rvk.ulb@uni-muenster.de](mailto:rvk.
 
 > [!TIP] Ideen zur Verbesserung und Ergänzung des Kurses?
 > Wir freuen uns jederzeit über Vorschläge!
+>
+> Wenn Sie einen Word- oder PDF-Export des Kurses haben möchten zum Kommentieren, melden Sie sich bitte.
 
 
 
