@@ -2,7 +2,7 @@
 
 author:   RVK-Koordinierungsstelle in der ULB Münster
 email:    rvk.ulb@uni‐muenster.de
-version:  2026-12-02
+version:  2026-12-03
 
 logo:     https://upload.wikimedia.org/wikipedia/commons/6/65/Regensburger_Verbundklassifikation_RVK_logo.svg
 icon:     https://upload.wikimedia.org/wikipedia/commons/6/65/Regensburger_Verbundklassifikation_RVK_logo.svg
@@ -96,7 +96,7 @@ Nach Abschluss des Kurses …
 Stand
 -------------------------
 
-2\. Dezember 2026 
+3\. Dezember 2026 
 <br/><br/>
 
 
@@ -2133,16 +2133,14 @@ Sortieren Sie diese Signaturen in die richtige Reihenfolge.
 - [( )			(X)			( )			( )  ]  AM 33100 H541 W45
 
 *Gruppe 2*
-
 - [[Platz 1]	[Platz 2]	[Platz 3]	[Platz 4]	[Platz 5]]
 - [( )			(X)			( )			( ) 		( ) ]  BK 6050 J25-2
-- [( )			( )			( )			()  		(x) ]  KV 6050 S571
+- [( )			( )			( )			( )  		(x) ]  KV 6050 S571
 - [( )			( )			(X)			( ) 		( ) ]  BK 6050 J25-10
 - [(X)			( )			( )			( ) 		( ) ]  BK 6050 A528
-- [( )			( )			( )			(x)  		() ]  BK 6050 T629
+- [( )			( )			( )			(x)  		( ) ]  BK 6050 T629
 
 *Gruppe 3*
-
 - [[Platz 1]	[Platz 2]	[Platz 3]	[Platz 4]]
 - [(X)			( )			( )			( )  ]  GC 9301 Q3 M25
 - [( )			( )			(X)			( )  ]  GC 9301 Q3 M77
@@ -2150,7 +2148,6 @@ Sortieren Sie diese Signaturen in die richtige Reihenfolge.
 - [( )			( )			( )			(X)  ]  GC 9302 Q3 M12
 
 *Gruppe 4*
-
 - [[Platz 1]	[Platz 2]	[Platz 3]	[Platz 4]]
 - [( )			( )			( )			(x)  ]  MS 1780 W774 A9
 - [( )			( )			(X)			( )  ]  MS 1780 W774 A895
@@ -2158,7 +2155,6 @@ Sortieren Sie diese Signaturen in die richtige Reihenfolge.
 - [(X)			( )			( )			( )  ]  MS 1780 W774 A222
 
 *Gruppe 5*
-
 - [[Platz 1]	[Platz 2]	[Platz 3]	[Platz 4]]
 - [(X)			( )			( )			( )  ]  ZY 6104 O618 M498
 - [( )			(X)			( )			( )  ]  ZY 6104 O62 S115
