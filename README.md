@@ -108,13 +108,13 @@ Stand
 Erstellung 
 -------------------------
 
-Viola Voß & Caroline Bruder (ULB Münster)
+Dr. Viola Voß & Caroline Bruder (ULB Münster)
 
-Vielen Dank an die Kolleg:innen aus den folgenden Bibliotheken, die Ideen, Material und Verbesserungsvorschläge zu diesem Kurs beigesteuert haben!
-* UB Braunschweig
-* UB Greifswald
-* ULB Münster
-* UB Regensburg
+Vielen Dank an die Kolleg:innen, die Ideen, Material und Verbesserungsvorschläge zu diesem Kurs beigesteuert haben!
+* UB Braunschweig – Ann-Christin Dallinga
+* UB Greifswald – Kai Steffen
+* UB Regensburg – Dr. Ines Häusler
+* ULB Tirol – Veronika Plößnig
 
 <br/>
 
