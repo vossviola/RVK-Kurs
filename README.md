@@ -58,6 +58,7 @@ Er gliedert sich in zwei Teile:
 
 6. Die RVK in Bibliotheken der ULB Münster
 
+<br/>
 
 Lernziele
 -------------------------
@@ -71,6 +72,10 @@ Nach Abschluss des Kurses …
 - können Sie verschiedene Strategien anwenden, um RVK-Notationen zu einem Thema zu finden,
 - können Sie RVK-Signaturen für Medien erstellen,
 - können Sie, wenn es im Lokalteil ein Kapitel zur Nutzung der RVK speziell an Ihrer Bibliothek gibt, die lokal geltenden Vorgaben anwenden, oder alternativ erläutern, wie diese Vorgaben für die ULB Münster aussehen.
+
+<br/>
+Ein vollständiger Durchlauf dauert je nach individueller Geschwindigkeit rund 2,5 bis 3 Stunden.
+<br/><br/>
 
 > [!TIP] **Hinweise zur Nutzung**
 > Über das Menü oben rechts können Sie über die Einstellungen – der Button mit den kleinen Schiebereglern – die Schriftgröße und die Kontrastfarbe anpassen und zwischen Hell-/Dunkel-Modus wechseln.
